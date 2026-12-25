@@ -17,7 +17,7 @@ Copy this directory into `~/.gemini/config/plugins/simplifiedclaim/` (or install
 Install the skills from the published GitHub repository:
 
 ```bash
-npx skills add yankelahiany/simplifiedclaim-plugin
+npx skills add SimplifiedClaim/sred-plugin
 ```
 
 ### MCP server standalone

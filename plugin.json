@@ -1,0 +1,6 @@
+{
+  "name": "simplifiedclaim",
+  "displayName": "SimplifiedClaim SR&ED",
+  "version": "1.0.0",
+  "description": "Canadian SR&ED (RS&DE) tax credit estimator, eligibility screener, and CRA T661 claim assistant powered by SimplifiedClaim. Estimate federal and provincial refundable ITCs (Ontario, Quebec, BC, Alberta, etc.) and screen R&D projects for SR&ED eligibility."
+}

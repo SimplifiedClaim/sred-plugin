@@ -1,5 +1,7 @@
 # SimplifiedClaim SR&ED Plugin
 
+[![Canadian SR&ED / RS&DE Tax Credit Calculator MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.simplifiedclaim/sred/badges/score.svg)](https://glama.ai/mcp/connectors/com.simplifiedclaim/sred)
+
 Canadian SR&ED (RS&DE) tax credit estimator, eligibility screener, and CRA T661 claim tools for AI coding agents (Antigravity, Claude Code, Cursor, and Codex).
 
 ## What is included

@@ -24,7 +24,6 @@ Open Claude and say **"check my SR&ED eligibility"** (or in Claude Code, run
 answers.
 
 ## When it's done
-Send your summary the fast way at **SimplifiedClaim.com/sred-screener**, or email it to
-**yankel@simplifiedclaim.com**. We'll review it and get back to you, usually within a day.
+Submit your summary at **SimplifiedClaim.com/sred-screener**. The team will review it and get back to you, usually within a day.
 
 Learn more at **SimplifiedClaim.com**.

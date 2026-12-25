@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.simplifiedclaim/sred",
-  "title": "SimplifiedClaim SR&ED",
+  "title": "Canadian SR&ED / RS&DE Tax Credit Calculator",
   "description": "Canadian SR&ED (RS&DE) tax credit estimator, CRA eligibility screener, and T661 claim assistant.",
-  "version": "3.6.2",
+  "version": "3.6.3",
   "websiteUrl": "https://simplifiedclaim.com/mcp",
   "repository": {
     "url": "https://github.com/SimplifiedClaim/sred-plugin",

@@ -1,12 +1,12 @@
 ---
 name: sred-credit-estimator
 description: >-
-  Estimate Canadian federal and provincial SR&ED (RS&DE) investment tax credits (ITCs)
-  for salaries, contractors, materials, and capital expenditures across Canadian
-  provinces (Ontario, Quebec, BC, Alberta, etc.). Use when a founder, CTO, accountant,
-  or developer asks "how much SR&ED credit would we get", "estimate our SR&ED refund",
-  "calculate SR&ED ITC for $X salary", or wants a quick federal + provincial SR&ED
-  tax credit calculation.
+  Estimate Canadian federal and provincial SR&ED (RS&DE) R&D investment tax credits
+  (ITCs) for salaries, contractors, materials, and capital expenditures across Canada
+  (Ontario, Quebec, BC, Alberta, etc.). Use whenever someone asks "how much SR&ED
+  credit would we get", "estimate our SR&ED refund", "calculate SR&ED ITC for $X
+  salary", "calculer notre crédit RS&DE", "estimation remboursement RS&DE Québec/Ontario",
+  or wants a CCPC or non-CCPC Canadian R&D tax credit calculation.
 ---
 
 # SR&ED Credit Estimator

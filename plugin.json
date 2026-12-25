@@ -2,5 +2,5 @@
   "name": "simplifiedclaim",
   "displayName": "Canadian SR&ED / RS&DE Tax Credit Calculator",
   "version": "1.0.0",
-  "description": "Estimate Canadian federal and provincial SR&ED (RS&DE) R&D tax credits (Ontario, Quebec, BC, Alberta, etc.), screen projects for CRA eligibility, and prepare T661 claims."
+  "description": "Estimate Canadian federal and provincial SR&ED (RS&DE) R&D tax credits across all Canadian provinces and territories, screen projects for CRA eligibility, and prepare T661 claims."
 }
